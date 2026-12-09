@@ -1,0 +1,25 @@
+{
+  "confluence": {
+    "auth": "basic",
+    "expectedPageCount": 4,
+    "maxAttachmentBytes": 2048,
+    "selection": {
+      "cql": "",
+      "rootPageIds": [
+        "98667"
+      ],
+      "spaces": []
+    },
+    "site": "https://incomra-coi.atlassian.net",
+    "syntheticTestSite": true
+  },
+  "frozenAt": "2026-12-09T20:12:00.486Z",
+  "group": {
+    "name": "Acceptance r20261209201153",
+    "slug": "acceptance-r20261209201153"
+  },
+  "modelApprovalReference": "ACCEPTANCE-MODEL-r20261209201153",
+  "namespace": "https://ontology.example/coi-acceptance-r20261209201153#",
+  "ownerTeam": "incomra/coi-acceptance-owners",
+  "signOffReference": "ACCEPTANCE-r20261209201153"
+}
