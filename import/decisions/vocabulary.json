@@ -1,0 +1,53 @@
+{
+  "decisions": [
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Depot",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/164031-depots-r20261209201153.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the scripted owner team of acceptance run r20261209201153, as the fixture expects.",
+      "term": "Depot"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Dispatch",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/98695-dispatch-r20261209201153.md"
+        }
+      ],
+      "limitations": [
+        "content/ACC/98695-dispatch-r20261209201153.md: unconverted jira at line 17"
+      ],
+      "rationale": "Accepted by the scripted owner team of acceptance run r20261209201153, as the fixture expects.",
+      "term": "Dispatch"
+    },
+    {
+      "ambiguityResolutions": [
+        {
+          "ambiguity": "a-4",
+          "decision": "A large depot serving a region; routing pages use hub loosely"
+        }
+      ],
+      "decisionReference": "vocabulary/Hub",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/164031-depots-r20261209201153.md"
+        },
+        {
+          "path": "content/ACC/164053-routing-r20261209201153.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the scripted owner team of acceptance run r20261209201153, as the fixture expects.",
+      "term": "Hub"
+    }
+  ],
+  "exportRevision": "86fe90cfdac17bedcd21430c4f1de9194f884f07",
+  "phase": "Vocabulary",
+  "schemaVersion": 1
+}
